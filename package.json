@@ -1,0 +1,17 @@
+{
+  "name": "embedded-daily-digest",
+  "version": "1.0.0",
+  "description": "AI-powered daily embedded systems newsletter with email delivery",
+  "main": "daily-digest.js",
+  "scripts": {
+    "start": "node daily-digest.js",
+    "test": "node -c daily-digest.js"
+  },
+  "keywords": ["embedded", "newsletter", "ai", "automation", "deepseek"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "nodemailer": "^9.0.1"
+  }
+}
