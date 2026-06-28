@@ -2,7 +2,8 @@
 # 右键 → 以管理员身份运行 PowerShell → 执行此脚本
 
 $taskName = "ObsidianDailyDigest"
-$scriptPath = "E:\ObsidianSpace\scripts\daily-digest.js"
+$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+$scriptPath = Join-Path $scriptDir "daily-digest.js"
 $nodePath = (Get-Command node -ErrorAction SilentlyContinue).Source
 
 if (-not $nodePath) {
@@ -29,6 +30,6 @@ Write-Host "  Task '$taskName' installed!" -ForegroundColor Green
 Write-Host "  Runs every 30 min after login." -ForegroundColor Green
 Write-Host "========================================" -ForegroundColor Green
 Write-Host ""
-Write-Host "Check logs: E:\ObsidianSpace\scripts\digest.log"
+Write-Host "Check logs: $scriptDir\digest.log"
 Write-Host "Test now:   node `"$scriptPath`""
 pause
